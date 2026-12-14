@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Natcar")(type "KiCad")(uri "${KIPRJMOD}/Natcar.pretty")(options "")(descr "NATCAR carrier Rev A")))

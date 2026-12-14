@@ -1,0 +1,21 @@
+References,Quantity,Value,Package,Specification
+U1,1,Teensy_4.1,PJRC Teensy 4.1 with pins,Already counted in car/bom.csv
+U1 sockets,2,1x24,2.54 mm vertical THT female,8.5 mm nominal body height and 1 mm finished holes
+J1,1,SUPPLY,1x03 vertical header,2.54 mm pitch and 0.635 mm square pins
+J2 J3,2,FAR / NEAR,1x05 vertical header,2.54 mm pitch and 0.635 mm square pins
+J4,1,DRV8701P,1x06 vertical header,2.54 mm pitch and 0.635 mm square pins
+J5,1,STEER,1x02 vertical header,2.54 mm pitch and 0.635 mm square pins
+J6,1,HALL,1x04 vertical header,2.54 mm pitch and 0.635 mm square pins
+JP1,1,VIN_LINK,1x02 vertical header,2.54 mm pitch and 0.635 mm square pins
+JP1 shunt,1,Removable jumper,2.54 mm,Leave open for USB
+R1,1,33k,0805,0.1% 0.125 W
+R2,1,10k,0805,0.1% 0.125 W
+R3 R4 R9 R10,4,10k,0805,1% 0.125 W
+R5 R6,2,47,0805,1% 0.125 W
+R7 R8,2,100,0805,1% 0.125 W
+R11,1,220,0805,1% 0.125 W
+R12 R13,2,4k7,0805,1% 0.125 W
+C1,1,10u,0805,10 V X5R or X7R 20%
+C2 C4 C5 C7,4,100n,0805,16 V X7R 10%
+C3,1,470p,0805,50 V C0G 5%
+C6,1,4u7,0805,10 V X5R or X7R 20%
