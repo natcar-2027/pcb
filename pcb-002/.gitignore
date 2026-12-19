@@ -1,0 +1,8 @@
+*.kicad_prl
+*.lck
+~*
+*-backups/
+__pycache__/
+power.dsn
+power.ses
+freerouting.json
